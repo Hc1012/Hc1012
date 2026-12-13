@@ -1,16 +1,19 @@
-## Hi there 👋
+## Joseph Chames
 
-<!--
-**Hc1012/Hc1012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I studied chemical engineering and worked in production planning at Johnson Matthey before completing an MSc in Applied AI. One question drives much of my work. **When does a model make a better decision than a simple rule?**
 
-Here are some ideas to get you started:
+### [SafePlant Agent](https://github.com/Hc1012/SafePlant-Agent) · Reactor simulation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I simulated faults in a chemical reactor and compared five ways to respond to the first alarm. With the same safety checks, a fixed cooling policy passed **69 of 101** scenarios. The language model passed **65**. In two cases, the system replaced a passing suggestion with a failing one.
+
+[Inspect two decisions on GitHub](https://github.com/Hc1012/SafePlant-Agent/blob/master/docs/OUTCOMES.md) · [Download the interactive explorer](https://github.com/Hc1012/SafePlant-Agent/raw/refs/heads/master/docs/outcome-explorer.html)
+
+### More of my work
+
+| Project | What you can explore |
+| --- | --- |
+| [OperatorMark](https://github.com/Hc1012/OperatorMark) | I trained ten neural operators to model fluid flow. Seven modified copies met the study’s performance criteria and evaded both ownership checks, but only with a numerical solver running on every prediction. |
+| [Planning Navigator](https://github.com/Hc1012/Planning-Navigator) | Check a planning claim against the exact Southwark policy it cites. [Try 18 examples](https://github.com/Hc1012/Planning-Navigator/raw/refs/heads/main/demo.html) and compare your judgement with the model’s. |
+| [RepoVeritas](https://github.com/Hc1012/RepoVeritas) | I labelled 294 claims about Python code. Run the scorer to see how a baseline gets 64% of the test set right while missing every case with insufficient evidence. |
+
+Both demos are standalone HTML files. Download and open them in a browser. No installation or API key required.
