@@ -17,3 +17,9 @@ I simulated faults in a chemical reactor and compared five ways to respond to th
 | [RepoVeritas](https://github.com/Hc1012/RepoVeritas) | I labelled 294 claims about Python code. Run the scorer to see how a baseline gets 64% of the test set right while missing every case with insufficient evidence. |
 
 Both demos run in your browser without an account or API key.
+
+### How I test a model's judgement
+
+- **Does the evidence support the answer?** I started with [verifier calibration](https://github.com/Hc1012/ntkmirror-isr-calibration), measured [sensitivity to evidence order](https://github.com/Hc1012/order-dispersion-scaling) and tested [similar but irrelevant code](https://github.com/Hc1012/isr-code-grounding). [ClinVeritas](https://github.com/Hc1012/ClinVeritas) explores the same question for consultation notes. Its labels still need independent review.
+- **When should an agent stop?** [Epistemic Gate](https://github.com/Hc1012/epistemic-gate/blob/main/docs/RESULTS.md#which-actions-were-lost) reduced critical errors but blocked more legitimate actions. I measured which tasks lost ground.
+- **What changes during training?** [Rare Word Pulse](https://github.com/Hc1012/Rare-Word-Pulse) compares a word in two contexts after one exposure. A separate [scaling study](https://hc1012.github.io/ntk-scaling-experiments/) tracks loss and approximation error across six budgets.
