@@ -1,5 +1,7 @@
 ## Joseph Chames
 
+**[Explore my portfolio](https://hc1012.github.io/Hc1012/)** · [Selected work](https://hc1012.github.io/Hc1012/#work) · [Research notes](https://hc1012.github.io/Hc1012/#research)
+
 I studied chemical engineering and worked in production planning at Johnson Matthey before completing an MSc in Applied AI. One question drives much of my work. **When does a model make a better decision than a simple rule?**
 
 ### [SafePlant Agent](https://github.com/Hc1012/SafePlant-Agent) · Reactor simulation
