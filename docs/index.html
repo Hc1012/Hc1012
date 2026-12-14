@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joseph Chames — Applied AI Engineer</title>
+<meta name="description" content="London-based applied AI engineer Joseph Chames. Replay a simulated reactor fault, explore Southwark planning evidence and read independent research on model ownership.">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="dm.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="results.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.55v-2.14c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.15v3.15c0 .31.21.67.79.55A11.5 11.5 0 0 0 12 .7Z"/></symbol></svg>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="wrap">
+<a class="brand" href="#top" aria-label="Joseph Chames home"><img src="mark.svg" width="50" height="38" alt=""></a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#research">Research</a><a href="#about">About</a></nav>
+<a class="github" href="https://github.com/Hc1012" aria-label="Joseph Chames on GitHub"><svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a>
+</header>
+<main>
+<section class="hero wrap">
+<div class="copy">
+<div class="location"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12H22"/></svg> London, UK <span class="separator">/</span> <time id="clock">Local time</time></div>
+<h1>Joseph Chames<span>.</span></h1>
+<p class="role">Applied AI Engineer</p>
+<p class="intro">I build AI systems and test where they fail. I’ve compared language models with fixed rules in a simulated reactor and studied how much evidence a model needs to make a claim.</p>
+<div class="links"><a class="btn" href="#work">Explore work</a><a href="#research" class="plain">Read my research</a></div>
+</div>
+<div class="art"><canvas aria-hidden="true" id="field"></canvas><div class="artTools" hidden><span>Drag to rotate</span><button id="motion" aria-label="Pause animation"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 2h3v12H3zm7 0h3v12h-3z"/></svg></button></div></div>
+</section>
+<section id="work" class="wrap">
+<div class="sectionHead"><h2>Selected work</h2><p>Interactive demos &amp; case studies</p></div>
+<article class="project">
+<div class="visual plant">
+<div class="panelHead"><b>SafePlant</b><span>Reactor replay</span></div>
+<div class="plot">
+<div class="readout" aria-live="polite"><span>Peak temperature</span><b id="peak">349.6 K</b><span id="outcome">Final action passed</span></div>
+<svg id="curve" viewBox="0 0 560 210" role="img" aria-label="Proposed and selected reactor temperatures over time"></svg>
+<div class="legend"><span>Final action</span><span>AI proposal</span></div></div>
+<div class="toggle" role="group" aria-label="Fouling severity"><button aria-pressed="true">Severe</button><button aria-pressed="false">Mild</button></div>
+</div>
+<div class="details"><span class="eyebrow">Process simulation</span><h3>SafePlant Agent</h3>
+<p>When a reactor develops a fault, does an AI suggestion beat a simple rule? I tested five approaches on the same 101 alarms. With the same screening checks, fixed cooling passed 69 cases and the language model passed 65.</p>
+<details><summary>Why two alarms matter</summary><p>Try the severity switch. In the severe case, rejecting the proposal prevented a simulated trip. In the mild case, rejection led to escalation and a trip. These examples use different seeds, so severity alone cannot explain the difference.</p><a href="https://github.com/Hc1012/SafePlant-Agent/blob/master/docs/REPLAY.md">Read the fallback analysis</a></details>
+<div class="links"><a class="btn" href="https://hc1012.github.io/SafePlant-Agent/">Launch replay</a><a class="plain" href="https://github.com/Hc1012/SafePlant-Agent">Source code</a></div></div>
+</article>
+<article class="project">
+<div class="visual planning"><div class="panelHead"><b>Planning Navigator</b><span>Southwark</span></div>
+<div class="claim"><span class="eyebrow">Policy P56 · Evidence check</span><blockquote>“Development should not be permitted when it causes an unacceptable loss of amenity to present or future occupiers or users”</blockquote>
+<strong>Does this excerpt set a three-metre limit?</strong>
+<div class="answers" role="group" aria-label="Assess the claim that this sets a three-metre limit"><button>Supported</button><button>Contradicted</button><button>Insufficient</button></div>
+<div id="answer" role="status">Choose a verdict using only the excerpt.</div></div></div>
+<div class="details"><span class="eyebrow">Evidence verification</span><h3>Planning Navigator</h3>
+<p>I built a planning tool for Southwark that checks each explanation against a quoted policy. It withheld every unsupported claim in a small, deliberately difficult set of 18 examples.</p>
+<details><summary>The mistake behind a correct decision</summary><p>The model called one claim contradicted when the excerpt simply said too little. Both verdicts withheld the claim. The tool made 18 correct display decisions while assigning 17 correct labels. This is a demonstration, not planning advice.</p></details>
+<div class="links"><a class="btn" href="https://hc1012.github.io/Planning-Navigator/">Try the casebook</a><a class="plain" href="https://github.com/Hc1012/Planning-Navigator">Source code</a></div></div>
+</article>
+<article class="project">
+<div class="visual operator"><div class="panelHead"><b>OperatorMark</b><span>Darcy flow</span></div><div class="matrix"><p>Useful copies that evaded both ownership checks</p><div id="cells"></div><div class="scale">Each square represents one of ten owners. The last two rows add solver steps to the 1,920-update models.</div></div></div>
+<div class="details"><span class="eyebrow">Scientific machine learning</span><h3>OperatorMark</h3>
+<p>Can a copied neural model stay useful after losing the signals that identify its owner? I trained ten neural operators and tested two ownership checks. Seven copies passed the utility tests and evaded both checks with a numerical solver at inference.</p>
+<details><summary>What the solver changes</summary><p>Without that correction, none of the same ten fine-tuned networks met every utility limit. The solver used the known equation coefficients. How much of the useful prediction came from the copied weights remains open.</p><a href="https://github.com/Hc1012/OperatorMark/blob/main/OWNER_RESULTS.md">Compare all ten owners</a></details>
+<div class="links"><a class="btn" href="https://doi.org/10.5281/zenodo.25164504">Read the paper</a><a class="plain" href="https://github.com/Hc1012/OperatorMark">Source code</a></div></div>
+</article>
+</section>
+<section id="research" class="wrap">
+<div class="sectionHead"><h2>Research notes</h2><p>Experiments, datasets &amp; replications</p></div>
+<div id="filters" role="group" aria-label="Filter studies"><button aria-pressed="true">All</button><button aria-pressed="false">Evaluation</button><button aria-pressed="false">Learning</button></div>
+<div class="papers">
+<a href="https://github.com/Hc1012/RepoVeritas"><b>RepoVeritas</b><span>When does a code snippet leave a claim undecidable? A dataset of 294 hand-labelled claims.</span></a>
+<a href="https://github.com/Hc1012/epistemic-gate"><b>Epistemic Gate</b><span>Checking proposed actions reduced critical errors by seven but blocked 18 more legitimate actions across 69 task pairs.</span></a>
+<a data-learning href="https://github.com/Hc1012/Rare-Word-Pulse"><b>Rare Word Pulse</b><span>One exposure raised a rare word’s score in both fitting and unfitting contexts. A lasting contextual advantage was unclear.</span></a>
+<a href="https://github.com/Hc1012/ClinVeritas"><b>ClinVeritas</b><span>A clinical claim labelling protocol in development. The 219 rows still need independent review.</span></a>
+<a href="https://github.com/Hc1012/isr-code-grounding"><b>Code grounding</b><span>Testing whether a verifier can tell relevant Python code from similar-looking distractors.</span></a>
+<a href="https://github.com/Hc1012/order-dispersion-scaling"><b>Evidence order</b><span>How much does a verifier’s answer change when the same evidence appears in a different order?</span></a>
+<a href="https://github.com/Hc1012/ntkmirror-isr-calibration"><b>Verifier calibration</b><span>In a 200-example study, penalising instability removed some of the signal that helped identify supported claims.</span></a>
+<a data-learning href="https://hc1012.github.io/ntk-scaling-experiments/"><b>NTK scaling</b><span>A reproduction and scaling study comparing training loss with approximation error across six gate budgets.</span></a>
+</div>
+</section>
+<section id="about" class="wrap"><h2>About me</h2><div><p>I studied Chemical and Energy Engineering and worked in production planning at Johnson Matthey before completing an MSc in Applied Artificial Intelligence at London South Bank University.</p>
+<p>Working in industry shaped the question I keep coming back to. When a model disagrees with a simple rule, what evidence would make me trust it? That’s why I publish the comparisons, including the ones where the simpler method wins.</p>
+<a class="btn" href="https://github.com/Hc1012"><svg aria-hidden="true"><use href="#gh"/></svg>Find me on GitHub</a></div></section>
+</main>
+<footer class="wrap"><span>Joseph Chames · London, UK</span><a href="#top">Back to top</a></footer>
+</body></html>
