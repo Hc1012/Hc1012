@@ -18,6 +18,10 @@ header{height:94px;gap:clamp(26px,4vw,70px);border-bottom:1px solid var(--line);
 nav{gap:clamp(20px,3vw,48px)}
 .github{gap:8px;border:1px solid #bfc1c1;border-radius:30px;padding:9px 19px;font-size:.95rem}
 .github svg,.btn svg{width:20px;height:20px}
+.profiles{display:flex;align-items:center;gap:10px}
+.linkedin svg{color:#0a66c2}
+@media(max-width:480px){header.wrap{gap:9px}header nav{gap:12px;font-size:.9rem}.profiles{gap:4px}}
+@media(max-width:355px){header .brand img{width:33px}header nav{gap:9px;font-size:.84rem}.profiles{gap:1px}}
 .hero{display:grid;grid-template-columns:54% 46%;position:relative;align-items:center;min-height:clamp(535px,43vw,675px);padding:76px 0 82px}
 .location,.eyebrow,.panelHead span,.scale,.artTools{font:500 .82rem/1.4 'Consolas','Courier New',monospace;letter-spacing:.06em}
 .location{gap:10px;text-transform:uppercase;color:#4f5256}
